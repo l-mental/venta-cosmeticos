@@ -1,0 +1,6 @@
+{
+  "name": "Maison Velour — Gestión & Ventas Cosméticas",
+  "description": "Sistema integral multi-rol para control de ventas, POS mostrador, inventario cosmético, cotizaciones PDF, finanzas y auditoría para administradores y empleados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
