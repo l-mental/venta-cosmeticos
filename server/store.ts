@@ -35,7 +35,10 @@ export interface StoreData {
   };
 }
 
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const IS_VERCEL = process.env.VERCEL === '1' || Boolean(process.env.VERCEL_ENV);
+const DATA_DIR = IS_VERCEL
+  ? path.resolve('/tmp', 'maison-velour-data')
+  : path.resolve(process.cwd(), 'data');
 const STORE_PATH = path.resolve(DATA_DIR, 'store.json');
 
 export function hashPassword(password: string, salt?: string): { hash: string; salt: string } {
